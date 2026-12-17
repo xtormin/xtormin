@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="48" viewBox="0 0 1200 48">
+  <defs>
+    <linearGradient id="redHi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff8080"/><stop offset=".45" stop-color="#ff2a3a"/><stop offset="1" stop-color="#d0101c"/>
+    </linearGradient>
+    <linearGradient id="redLo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a50b15"/><stop offset="1" stop-color="#4d0207"/>
+    </linearGradient>
+    <linearGradient id="grHi" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7d838d"/><stop offset=".5" stop-color="#3a3e45"/><stop offset="1" stop-color="#24272c"/>
+    </linearGradient>
+    <linearGradient id="grLo" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#16181b"/><stop offset="1" stop-color="#060607"/>
+    </linearGradient>
+    <clipPath id="cL"><rect x="-60" y="-60" width="158.5" height="320"/></clipPath>
+    <clipPath id="cR"><rect x="101.5" y="-60" width="158.5" height="320"/></clipPath>
+    <polygon id="hi"   points="30,83 170,83 180,100 20,100"/>
+    <polygon id="lo"   points="20,100 180,100 170,117 30,117"/>
+    <polygon id="full" points="30,83 170,83 180,100 170,117 30,117 20,100"/>
+    <linearGradient id="lnL" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff2a3a" stop-opacity="0"/><stop offset="1" stop-color="#ff2a3a" stop-opacity=".9"/>
+    </linearGradient>
+    <linearGradient id="lnR" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff2a3a" stop-opacity=".9"/><stop offset="1" stop-color="#ff2a3a" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="23.25" width="568" height="1.5" fill="url(#lnL)"/>
+  <rect x="632" y="23.25" width="568" height="1.5" fill="url(#lnR)"/>
+  <circle cy="24" r="2.5" fill="#ffd0d3">
+    <animate attributeName="cx" values="566;0" dur="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="24" r="2.5" fill="#ffd0d3">
+    <animate attributeName="cx" values="634;1200" dur="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <g transform="translate(580 4) scale(.2)"><line x1="100" y1="4" x2="100" y2="20" stroke="#ff2a3a" stroke-width="5" stroke-linecap="round"/><line x1="100" y1="180" x2="100" y2="196" stroke="#ff2a3a" stroke-width="5" stroke-linecap="round"/><line x1="4" y1="100" x2="20" y2="100" stroke="#ff2a3a" stroke-width="5" stroke-linecap="round"/><line x1="180" y1="100" x2="196" y2="100" stroke="#ff2a3a" stroke-width="5" stroke-linecap="round"/>
+    <use href="#full" transform="rotate(45 100 100)" fill="#000" stroke="#000" stroke-width="8" stroke-linejoin="round"/>
+    <g clip-path="url(#cL)">
+      <use href="#hi" transform="rotate(45 100 100)" fill="url(#redHi)"/><use href="#lo" transform="rotate(45 100 100)" fill="url(#redLo)"/>
+    </g>
+    <g clip-path="url(#cR)">
+      <use href="#hi" transform="rotate(45 100 100)" fill="url(#grHi)"/><use href="#lo" transform="rotate(45 100 100)" fill="url(#grLo)"/>
+      <use href="#full" transform="rotate(45 100 100)" fill="none" stroke="#ff2a3a" stroke-opacity=".6" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+    <line x1="24" y1="100" x2="176" y2="100" transform="rotate(45 100 100)" stroke="#fff" stroke-opacity=".22" stroke-width="1"/>
+    <use href="#full" transform="rotate(-45 100 100)" fill="#000" stroke="#000" stroke-width="8" stroke-linejoin="round"/>
+    <g clip-path="url(#cL)">
+      <use href="#hi" transform="rotate(-45 100 100)" fill="url(#redHi)"/><use href="#lo" transform="rotate(-45 100 100)" fill="url(#redLo)"/>
+    </g>
+    <g clip-path="url(#cR)">
+      <use href="#hi" transform="rotate(-45 100 100)" fill="url(#grHi)"/><use href="#lo" transform="rotate(-45 100 100)" fill="url(#grLo)"/>
+      <use href="#full" transform="rotate(-45 100 100)" fill="none" stroke="#ff2a3a" stroke-opacity=".6" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+    <line x1="24" y1="100" x2="176" y2="100" transform="rotate(-45 100 100)" stroke="#fff" stroke-opacity=".22" stroke-width="1"/></g>
+</svg>
